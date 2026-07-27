@@ -1,6 +1,4 @@
 # ⚡ Fireflies.ai Clone - AI Meeting Assistant & Transcription Platform
-> **SDE Fullstack Assignment Submission**  
-> *Developed for Fireflies.ai SDE Evaluation*
 
 A full-stack, production-ready clone of the **Fireflies.ai** meeting-assistant platform built with **Next.js 15 (TypeScript)**, **FastAPI (Python)**, **SQLAlchemy**, and **SQLite**. Recreates Fireflies's modern workspace experience, interactive audio-synced transcripts, AI meeting summaries, action item management, and AskFred AI chat.
 
