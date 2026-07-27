@@ -1,0 +1,16 @@
+# Python byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE / Editor files
+.vscode/
+.idea/
+
+# Environment Variables
+.env
