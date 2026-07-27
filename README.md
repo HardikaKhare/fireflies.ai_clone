@@ -1,14 +1,10 @@
 # ⚡ Fireflies.ai Clone - AI Meeting Assistant & Transcription Platform
-> **SDE Fullstack Assignment Submission**  
-> *Developed for Fireflies.ai SDE Evaluation*
-
 ---
 
 ## 🌐 Live Deployed Application & Repository Links
 
 - 🚀 **Live Frontend Application**: [https://fireflies-ai-clone-sand.vercel.app](https://fireflies-ai-clone-sand.vercel.app)
 - ⚡ **Live Backend REST API**: [https://fireflies-ai-backend-pwbo.onrender.com](https://fireflies-ai-backend-pwbo.onrender.com)
-- 💻 **GitHub Repository**: [https://github.com/HardikaKhare/fireflies.ai_clone](https://github.com/HardikaKhare/fireflies.ai_clone)
 
 ---
 
