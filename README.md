@@ -1,4 +1,18 @@
 # ⚡ Fireflies.ai Clone - AI Meeting Assistant & Transcription Platform
+> **SDE Fullstack Assignment Submission**  
+> *Developed for Fireflies.ai SDE Evaluation*
+
+---
+
+## 🌐 Live Deployed Application & Repository Links
+
+- 🚀 **Live Frontend Application**: [https://fireflies-ai-clone-sand.vercel.app](https://fireflies-ai-clone-sand.vercel.app)
+- ⚡ **Live Backend REST API**: [https://fireflies-ai-backend-pwbo.onrender.com](https://fireflies-ai-backend-pwbo.onrender.com)
+- 💻 **GitHub Repository**: [https://github.com/HardikaKhare/fireflies.ai_clone](https://github.com/HardikaKhare/fireflies.ai_clone)
+
+---
+
+## 📖 Overview
 
 A full-stack, production-ready clone of the **Fireflies.ai** meeting-assistant platform built with **Next.js 15 (TypeScript)**, **FastAPI (Python)**, **SQLAlchemy**, and **SQLite**. Recreates Fireflies's modern workspace experience, interactive audio-synced transcripts, AI meeting summaries, action item management, and AskFred AI chat.
 
@@ -99,7 +113,7 @@ fireflies-clone/
 │
 ├── frontend/
 │   ├── app/                 # Next.js 15 App Router Pages
-│   │   ├── page.tsx         # Home Dashboard (My Feed & Fireflies Notetaker)
+│   │   ├── page.tsx         # Home Dashboard (Welcome Banner, Metrics, Feed & Notetaker)
 │   │   ├── meetings/        # Meetings Library Page (`/meetings`)
 │   │   ├── meetings/[id]/   # 3-Column Interactive Meeting Workspace
 │   │   ├── search/          # Global Workspace Search (`/search`)
