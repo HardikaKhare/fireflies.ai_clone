@@ -8,7 +8,6 @@ import { useToast } from '@/lib/ToastContext';
 import {
   Mic,
   Calendar,
-  Plus,
   Bot,
   Sparkles,
   ChevronDown,
@@ -51,7 +50,7 @@ export default function HomeDashboardPage() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Left Column: Welcome Banner, Workspace Stats & My Feed (~8 Cols) */}
         <div className="lg:col-span-8 space-y-6">
-          {/* Welcome Banner Requested by User */}
+          {/* Welcome Banner */}
           <div className="p-6 rounded-3xl bg-gradient-to-r from-purple-50 via-white to-purple-50/50 dark:from-[#1a0f3a] dark:via-[#120a2a] dark:to-[#1a0f3a] border border-purple-100 dark:border-[#2b1752] shadow-sm space-y-1">
             <h1 className="text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight">
               Welcome back, Hardika
@@ -61,7 +60,7 @@ export default function HomeDashboardPage() {
             </p>
           </div>
 
-          {/* 4 Workspace Metrics Cards Requested by User */}
+          {/* 4 Workspace Metrics Cards */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {/* Metric 1: Meetings */}
             <div className="p-4 rounded-2xl bg-white dark:bg-[#120a2a] border border-slate-200 dark:border-[#2b1752] shadow-sm space-y-1">
@@ -108,7 +107,7 @@ export default function HomeDashboardPage() {
             </div>
           </div>
 
-          {/* My Feed Section with Increased Font Size */}
+          {/* My Feed Section */}
           <div className="p-6 rounded-3xl bg-white dark:bg-[#120a2a] border border-slate-200 dark:border-[#2b1752] shadow-sm space-y-4">
             {/* Feed Tab Header */}
             <div className="border-b border-slate-100 dark:border-[#2b1752] pb-3 flex items-center justify-between">
@@ -157,7 +156,7 @@ export default function HomeDashboardPage() {
                       </Link>
                     </div>
 
-                    {/* Bullet Highlights with Increased Text Size */}
+                    {/* Bullet Highlights */}
                     <div className="space-y-2 text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed font-medium pl-2">
                       <div className="flex items-start gap-2">
                         <Star className="w-4 h-4 text-amber-500 shrink-0 mt-0.5" />

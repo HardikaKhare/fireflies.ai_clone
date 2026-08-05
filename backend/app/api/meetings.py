@@ -6,8 +6,7 @@ from app.models.meeting import Meeting, Participant, TranscriptSegment, ActionIt
 from app.schemas.meeting import (
     MeetingCreate, MeetingUpdate, MeetingListOut, MeetingDetailOut,
     TranscriptSegmentCreate, TranscriptSegmentUpdate, TranscriptSegmentOut,
-    ActionItemCreate, ActionItemUpdate, ActionItemOut,
-    ParticipantCreate, ParticipantOut
+    ActionItemCreate, ActionItemUpdate, ActionItemOut,ParticipantOut
 )
 
 router = APIRouter(prefix="/api/meetings", tags=["meetings"])

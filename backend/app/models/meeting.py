@@ -14,7 +14,7 @@ class Meeting(Base):
     audio_url = Column(String(500), nullable=True)
     video_url = Column(String(500), nullable=True)
     category = Column(String(100), default="Product & Engineering")
-    created_at = Column(DateTime, default=datetime.utcnow)
+    created_at = Column(DateTime, default=datetime.timezone.utc.now)
 
     participants = relationship("Participant", back_populates="meeting", cascade="all, delete-orphan")
     transcript_segments = relationship("TranscriptSegment", back_populates="meeting", cascade="all, delete-orphan", order_by="TranscriptSegment.start_time")
